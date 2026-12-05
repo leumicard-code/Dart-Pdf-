@@ -1,4 +1,4 @@
-# studio_reader
+# studio_reader The README file is still being written; it will be ready soon.
 <img width="1140" height="962" alt="image" src="https://github.com/user-attachments/assets/2c78a143-768e-4943-a46e-412390d35a0e" />
 
 A new Flutter project.
